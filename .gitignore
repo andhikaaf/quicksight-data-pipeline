@@ -1,0 +1,40 @@
+# Terraform local files & directories
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfcore
+*.backup
+
+# Lock file (Optional: see note below)
+# .terraform.lock.hcl
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+terraform.tfvars
+
+# Local build artifacts & compressed files
+*.zip
+lambda_function.zip
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Log files
+*.log
+crash.log
+
+# OS & System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE directories
+.vscode/
+.idea/
+*.swp
